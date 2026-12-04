@@ -6,4 +6,4 @@ Requires an authenticated ClosedLoop AI MCP connection exposing the named tools.
 
 This package does not include an OpenClaw MCP bridge. OpenClaw connectivity has not been tested.
 
-The workflow comes from the [public ClosedLoop AI skills repository](https://github.com/closedloop-ai-org/claude-code-skills/tree/main/skills/closedloop-scope-guard). The original MIT copyright and permission notice is included in LICENSE.
+The workflow comes from the [public ClosedLoop AI skills repository](https://github.com/closedloop-ai-org/claude-code-skills/tree/main/skills/closedloop-scope-guard). This distribution copy is licensed under MIT-0; the original upstream repository's MIT license is unchanged.
